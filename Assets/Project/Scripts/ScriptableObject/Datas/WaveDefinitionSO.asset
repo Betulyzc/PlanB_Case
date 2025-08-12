@@ -15,12 +15,12 @@ MonoBehaviour:
   entries:
   - enemy: {fileID: 11400000, guid: 3807c8e95b212c246b43f1b62fe53bb6, type: 2}
     count: 5
-    interval: 3
+    interval: 2
   - enemy: {fileID: 11400000, guid: ce2ddd7a6d333e74584a46d0a46e831e, type: 2}
     count: 5
     interval: 1
   - enemy: {fileID: 11400000, guid: 514566596115ebe428550501583203d5, type: 2}
-    count: 50
-    interval: 0.5
+    count: 22
+    interval: 0.7
   useLanes: 1
   waveDelay: 5

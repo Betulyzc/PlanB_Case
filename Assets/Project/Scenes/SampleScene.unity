@@ -3659,7 +3659,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea6d4190e16606345b5a292a0842a422, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startGold: 30
+  startGold: 50
   OnGoldChanged:
     m_PersistentCalls:
       m_Calls: []

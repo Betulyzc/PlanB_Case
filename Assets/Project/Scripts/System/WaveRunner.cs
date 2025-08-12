@@ -147,7 +147,6 @@ public sealed class WaveRunner : MonoBehaviour
         h.Died -= OnEnemyDied;
         var m = h.GetComponent<EnemyMover>();
         if (m) m.Escaped -= OnEnemyEscaped;
-
     }
 
     void OnEnemyEscaped(EnemyMover m)
@@ -176,13 +175,18 @@ public sealed class WaveRunner : MonoBehaviour
 
         yield return WaitUntilCleared();
 
-        bool allKilledByPlayer = (spawnedThisCycle > 0 &&
-                                  killedThisCycle == spawnedThisCycle &&
-                                  escapedThisCycle == 0);
+        bool baseAlive = (baseTower != null && baseTower.Current > 0);
 
-        if (baseTower != null && baseTower.Current > 0 && allKilledByPlayer)
+        bool flawless = (spawnedThisCycle > 0 &&
+                         killedThisCycle == spawnedThisCycle &&
+                         escapedThisCycle == 0);
+
+        if (baseAlive)
         {
-            GameOverUI.Instance?.Win("Tüm düþmanlar mermiyle yok edildi!");
+            string msg = flawless
+                ? "Tüm düþmanlar mermiyle yok edildi!"
+                : "Tüm dalgalar bitti, base hayatta!";
+            GameOverUI.Instance?.Win(msg);
             Time.timeScale = 0f;
         }
     }

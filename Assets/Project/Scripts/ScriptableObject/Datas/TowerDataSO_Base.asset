@@ -17,4 +17,4 @@ MonoBehaviour:
   fireRate: 0
   projectile: {fileID: 0}
   cost: 0
-  maxHP: 25
+  maxHP: 30
