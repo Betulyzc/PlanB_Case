@@ -1,0 +1,10 @@
+* text=auto eol=lf
+
+# Unity YAML (sahneler, prefablar)
+*.unity text
+*.prefab text
+*.mat text
+*.anim text
+*.controller text
+*.asset text
+*.meta text
